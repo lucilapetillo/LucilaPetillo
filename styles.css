@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #e6f4ea;
+    color: #2e4d36;
+}
+
+header {
+    background-color: #c8e6c9;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+section {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #256d44;
+    border-bottom: 2px solid #a5d6a7;
+    padding-bottom: 5px;
+}
+
+.proyecto {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.proyecto h4 {
+    margin-top: 0;
+    color: #2e7d32;
+}
+
+.tecnologias {
+    font-size: 0.9em;
+    color: #4f6f52;
+    margin-bottom: 10px;
+}
+
+.proyecto a {
+    text-decoration: none;
+    color: white;
+    background-color: #66bb6a;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.proyecto a:hover {
+    background-color: #388e3c;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #c8e6c9;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #256d44;
+    font-weight: bold;
+    text-decoration: none;
+}
